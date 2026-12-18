@@ -1,23 +1,24 @@
 class Solution {
 public:
-    void func(vector<int>&nums,set<vector<int>>&st,vector<int>temp,int i){
-        int n=nums.size();
-        if(i==n){
+    void func(vector<int>&nums,set<vector<int>>&st,vector<int>&temp,int ind,int n){
+        if(ind==n){
             st.insert(temp);
             return;
         }
-        func(nums,st,temp,i+1);
-        temp.push_back(nums[i]);
-        func(nums,st,temp,i+1);
 
+        temp.push_back(nums[ind]);
+        func(nums,st,temp,ind+1,n);
+        temp.pop_back();
+        func(nums,st,temp,ind+1,n);
     }
     vector<vector<int>> subsetsWithDup(vector<int>& nums) {
         sort(nums.begin(),nums.end());
-        vector<vector<int>>ans;
-        vector<int>temp;
+        int n=nums.size();
         set<vector<int>>st;
-        func(nums,st,temp,0);
-        return vector<vector<int>>(st.begin(),st.end());
-
+        vector<int>temp;
+        func(nums,st,temp,0,n);
+        vector<vector<int>>ans(st.begin(),st.end());
+        return ans;
+        
     }
 };
