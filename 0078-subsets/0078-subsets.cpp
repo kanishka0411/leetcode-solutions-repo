@@ -1,23 +1,20 @@
 class Solution {
 public:
-    void func(vector<int>&nums,vector<vector<int>>&ans,int i,vector<int>temp){
-        int n=nums.size();
-        if(i==n){
+    void func(vector<int>&nums,vector<vector<int>>&ans,vector<int>&temp,int ind,int n){
+        if(ind==n){
             ans.push_back(temp);
             return;
-        } 
-        func(nums,ans,i+1,temp);
-        temp.push_back(nums[i]);
-        func(nums,ans,i+1,temp);
+        }
+        temp.push_back(nums[ind]);
+        func(nums,ans,temp,ind+1,n);
+        temp.pop_back();
+        func(nums,ans,temp,ind+1,n);
     }
     vector<vector<int>> subsets(vector<int>& nums) {
         int n=nums.size();
         vector<vector<int>>ans;
         vector<int>temp;
-        // ans.push_back(temp);
-        func(nums,ans,0,temp);
-
+        func(nums,ans,temp,0,n);
         return ans;
-        
     }
 };
