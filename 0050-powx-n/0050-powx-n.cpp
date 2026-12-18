@@ -1,16 +1,19 @@
 class Solution {
 public:
-    double myPow(double x, int n) {
-        long long temp=n;
-        if(temp<0){
+    long double power(long double x,long long n){
+        if(n==0) return 1;
+        if(n<0){
             x=1/x;
-            temp=-temp;
+            n=-n;
         }
-        if(temp==0) return 1;
-        if(temp%2==1){
-            return x*myPow(x*x,(temp-1)/2);
-        }else{
-            return myPow(x*x,temp/2);
+
+        if(n%2==1){
+            return x * myPow(x,n-1);
         }
+        return myPow(x*x,n/2);
+    }
+    double myPow(double x, int n) {
+        return pow(x,n);
+
     }
 };
