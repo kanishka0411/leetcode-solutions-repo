@@ -1,36 +1,25 @@
 class Solution {
 public:
-
-    void func(vector<int>&candidates,vector<vector<int>>&ans,vector<int>&temp,int i,int target){
+    void func(int ind,vector<int>&candidates,int target,vector<vector<int>>&ans,vector<int>&temp){
         int n=candidates.size();
         if(target==0){
             ans.push_back(temp);
             return;
         }
-        if(i>=n || target<0){
-            return;
+        for(int i=ind;i<n;i++){
+            if(i>ind && candidates[i]==candidates[i-1]) continue;
+            if(candidates[i]>target) break;
+            temp.push_back(candidates[i]);
+            func(i+1,candidates,target-candidates[i],ans,temp);
+            temp.pop_back();
         }
-
-        temp.push_back(candidates[i]);
-        func(candidates,ans,temp,i+1,target-candidates[i]);
-        temp.pop_back();
-
-        for(int j=i+1;j<n;j++){
-            if(candidates[j]!=candidates[i]){
-                func(candidates,ans,temp,j,target);
-                break;
-            }
-        }
-
-        
     }
     vector<vector<int>> combinationSum2(vector<int>& candidates, int target) {
         sort(candidates.begin(),candidates.end());
         vector<vector<int>>ans;
-        set<vector<int>>st;
         vector<int>temp;
-        func(candidates,ans,temp,0,target);
+        func(0,candidates,target,ans,temp);
         return ans;
-        
+
     }
 };
