@@ -1045,4 +1045,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0084-largest-rectangle-in-histogram) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
