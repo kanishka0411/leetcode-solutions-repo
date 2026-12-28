@@ -7,7 +7,7 @@ public:
         while(!q.empty()){
             int n=q.front();
             q.pop();
-            for(auto it:adj[node]){
+            for(auto it:adj[n]){
                 if(!vis[it]){
                     vis[it]=1;
                     q.push(it);
