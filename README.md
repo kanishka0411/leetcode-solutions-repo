@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0704-binary-search) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0435-non-overlapping-intervals) |
+| [0542-01-matrix](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0542-01-matrix) |
 | [0943-sum-of-subarray-minimums](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0943-sum-of-subarray-minimums) |
 | [1411-number-of-ways-to-paint-n-3-grid](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
 | [1931-painting-a-grid-with-three-different-colors](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/1931-painting-a-grid-with-three-different-colors) |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0289-game-of-life) |
 | [0407-trapping-rain-water-ii](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0407-trapping-rain-water-ii) |
 | [0498-diagonal-traverse](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0498-diagonal-traverse) |
+| [0542-01-matrix](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/1020-number-of-enclaves) |
@@ -678,6 +681,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0407-trapping-rain-water-ii](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0407-trapping-rain-water-ii) |
+| [0542-01-matrix](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/kanishka0411/leetcode-solutions-repo/tree/master/0662-maximum-width-of-binary-tree) |
